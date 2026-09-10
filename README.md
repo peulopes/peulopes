@@ -1,7 +1,7 @@
 ## Hi there 👋
 
-My name is Manuel, and I’m a curious software developer working on turning the ideas I get while hiking into reality.
+My name is Manuel, and I’m a software developer, orienteering athlete and a overall curious person.
 
-- 🔭 I’m currently working @ SIBS FPS
-- 🌱 I’m currently learning react and norwegian
+- 🔭 I’m currently working @ NTNU
+- 🌱 I’m currently learning Vue and norwegian
 
